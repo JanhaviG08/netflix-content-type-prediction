@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets / local settings
+.env
+
+# Generated files (re-create them with preprocessing.py and train.py)
+models/*.joblib
+data/processed/*.csv
+reports/*.json
+reports/*.csv
+reports/*.md
+reports/figures/*.png
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Packaging
+*.zip
